@@ -71,6 +71,39 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/
 
 
 
+#EXTINF:-1 tvg-id="SKYSPORTSMIXAQ" tvg-name="SKY SPORTS MIX - AQ" group-title="Sports",SKY SPORTS MIX - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+
+#EXTINF:-1 tvg-id="LIGUE1PLUSAQ" tvg-name="LIGUE 1+ AQ" group-title="Sports",LIGUE 1+ AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd
+
+#EXTINF:-1 tvg-id="SKYBUNDESLIGAAQ" tvg-name="SKY BUNDESLIGA - AQ" group-title="Sports",SKY BUNDESLIGA - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=28c270de72ed2ffab8b477c2f3d35c61:dfe35a85f9ba6326a2f9f8514bac99b8
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd
+
+#EXTINF:-1 tvg-id="FOXONEAQ" tvg-name="FOX ONE AQ" group-title="Sports",FOX ONE AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd
+
+#EXTINF:-1 tvg-id="FOXSOCCERPLUSHD" tvg-name="FOX SOCCER PLUS HD" group-title="Sports",FOX SOCCER PLUS HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
+https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
+
+
+
 #EXTINF:-1 tvg-id="SKYSPORTTOPEVENTFHD" tvg-name="SKY SPORT TOP EVENT - FHD" group-title="Sports",SKY TOP EVENT - FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.license_type=clearkey
